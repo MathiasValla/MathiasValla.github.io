@@ -1,0 +1,27 @@
+title: Mathias Valla
+description: Fully qualified actuary and postdoctoral researcher at the DIALog Research Chair.
+url: https://mathiasvalla.github.io
+markdown: kramdown
+exclude: [README.md]
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+navigation:
+  - title: News
+    url: /
+  - title: About
+    url: /about/
+  - title: Publications
+    url: /publications/
+  - title: Talks
+    url: /talks/
+  - title: Teaching
+    url: /teaching/
+  - title: Related activities
+    url: /related-activities/
+  - title: CV
+    url: /cv/
+  - title: Contact
+    url: /contact-me/

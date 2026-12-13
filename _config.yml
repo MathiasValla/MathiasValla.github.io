@@ -25,3 +25,20 @@ navigation:
     url: /cv/
   - title: Contact
     url: /contact-me/
+author:
+  role: PhD, fully qualified actuary
+  affiliation: DIALog Research Chair
+  links:
+    - title: Email
+      url: "mailto:mathias.valla@gmail.com"
+    - title: GitHub
+      url: https://github.com/MathiasValla
+    - title: LinkedIn
+      url: https://www.linkedin.com/in/mathias-valla-phd-5b2b33b5/
+topics:
+  - Tree-based models
+  - Ruin theory
+  - Recreational maths
+  - Lapse risk
+  - Climate risk
+  - Other

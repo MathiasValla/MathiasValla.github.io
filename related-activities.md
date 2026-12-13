@@ -10,6 +10,12 @@ permalink: /related-activities/
 - [non-greedy-decision-trees](<https://github.com/MathiasValla/non-greedy-decision-trees>) · Lookahead decision trees and forests.
 - [ruin\_theory](<https://github.com/MathiasValla/ruin_theory>) · Python package for ruin theory (in development).
 
+## 3Blue1Brown French translation and voice-over
+
+I translate and dub mathematics and science videos in French for Grant Sanderson’s [3Blue1Brown](https://www.3blue1brown.com/).
+
+[Browse my French dubs, newest first](/3b1b/).
+
 ## Doctoral coursework
 
 - *2020-2021*         Economics and Management of Organizations : An Experimental Emphasis – 21 hours - Passed

@@ -8,4 +8,6 @@ Publications and talks use topic tags at the end of each Markdown list item. Reu
 
 The French dubbing catalogue is in `3b1b.md`. Add completed dubs under their completion month, most recent first.
 
-The layout follows the Academic Pages structure used on [Katrien Antonio’s website](https://github.com/katrienantonio/katrienantonio.github.io).
+## Design credit
+
+The layout is inspired by the open-source Jekyll template published by [Academic Pages](https://academicpages.github.io/).
